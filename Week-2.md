@@ -21,5 +21,5 @@ Van deze schetsen heb ik een wireflow gemaakt. Deze is hier onder te zien. Met t
 3. De error state, ik heb ervoor gekozen om dit met een rode kleur aan te geven. Bij het registreren moet 2 keer een wachtwoord ingevoerd worden, zodra deze niet met elkaar overeen komen wordt de 2e balk rood.
 4. Bij dit scherm is nogmaals het registreren te zien, maar hier kan de gebruiker zien dat beide wachtwoorden goed zijn ingevuld en de gebruiker nu klaar is om op de registreren knop te drukken.
 5. De loading state, hier heb ik gebruik gemaakt van een tussenscherm die aangeeft dat het even kan duren voordat de gebruiker zijn of haar bevestiging e-mail krijgt. 
-6. De ideal state, de gebruiker kan met zijn of haar eigen account inloggen op de app. 
+6. De ideal state, de gebruiker kan met zijn of haar eigen account inloggen op de app. Dit gaat snel omdat de gebruikersnaam en het wachtwoord zijn opgeslagen in de app. 
 
