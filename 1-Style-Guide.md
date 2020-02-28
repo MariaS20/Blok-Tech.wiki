@@ -2,7 +2,7 @@
 
 ## Kleuren
 Bij de kleuren zie je vooral dat er veel rood en roze gebruikt wordt. Verder bij alle andere apps worden vooral primaire kleuren gebruikt.
-![kleuren](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.17.48.png)
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/colors.png)
 
 ## Logo's
 Bij veel apps is er iets in het logo verbonden met de liefde. Bij Tinder is dit bijvoorbeeld het vlammetje, bij Elite Dating is er een pijl en boog van cupido geïllustreerd etc.
