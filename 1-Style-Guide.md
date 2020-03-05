@@ -1,31 +1,23 @@
 # Style guide Project Tech
 
 ## Kleuren
-Bij de kleuren zie je vooral dat er veel rood en roze gebruikt wordt. Verder bij alle andere apps worden vooral primaire kleuren gebruikt.
-![](https://github.com/MariaS20/Blok-Tech/blob/master/images/colors.png)
+Voor de kleuren heb ik vooral primaire/vrolijke kleuren gebruikt. Ik wil veel doen met een witte achtergrond zodat de kleuren meer opvallen.
+
+![Colors](https://github.com/MariaS20/Blok-Tech/blob/master/images/colorscheme.png)
 
 ## Logo's
-Bij veel apps is er iets in het logo verbonden met de liefde. Bij Tinder is dit bijvoorbeeld het vlammetje, bij Elite Dating is er een pijl en boog van cupido geïllustreerd etc.
+Voor het logo wil ik vooral iets doen met een muzieknoot. Of in het thema van muziek. Hieronder heb ik een paar voorbeelden gemaakt. Ik heb gekozen voor de kleuren die ik hierboven heb aangegeven. Voor de naam heb ik gekozen voor soundmatch.
 
-![Logo](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.24.14.png)
+![logo](https://github.com/MariaS20/Blok-Tech/blob/master/images/soundmatchLogo.png)
 
 ## Fonts
-Het font van Tinder.
+Voor het font heb ik gekozen voor de combinatie van Oswald en Open Sans. 
 
+![Font](https://github.com/MariaS20/Blok-Tech/blob/master/images/oswaldFont.png)
 
-![Font Tinder](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.34.06.png)
-
-De verschillende fonts van Bumble.
-
-
-![font Bumble](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.35.44.png)
-
-![Font bumble](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.35.51.png)
-
-![Font Bumble](https://github.com/MariaS20/Project-Tech/blob/master/Project%20Tech/images/Schermafbeelding%202020-02-13%20om%2021.35.57.png)
 
 ## Visuals
-Voor de visuals van de app worden vooral foto's gebruikt van mensen die of met elkaar op de foto staan, of in hun eentje.
+Voor de visuals van de app worden vooral foto's gebruikt van mensen die of met elkaar op de foto staan, of in hun eentje. Hier wil ik ook gebruik van maken. Hieronder voorbeelden van andere apps. 
 
 Visuals voor tinder reclame.
 
