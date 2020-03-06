@@ -13,8 +13,12 @@ Zelf vind ik dit niet heel handig omdat er geen onderscheid wordt gemaakt en ik 
 ### EJS
 
 
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/EJS.png)
+
 
 ### Handlebars
+
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Handlebars.png)
 
 ## Mijn keuze
 
