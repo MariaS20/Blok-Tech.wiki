@@ -1,4 +1,6 @@
-# Templating engines
+# Research Templating engines
+
+## Templating engines
 Ik heb onderzoek gedaan naar 3 verschillende template engines: Pug, Ejs en Handlebars. Hieronder laat ik mijn keuze zien en ook waarom ik deze heb gekozen. 
 
 ### Pug
