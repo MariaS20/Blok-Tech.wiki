@@ -6,6 +6,10 @@ Ik heb de volgende dating apps onderzocht: Tinder, Bumble en Tastebuds.
 
 Ik heb zelf uitgeprobeerd hoe je inlogt bij Tinder en registreert. Hieronder de foto's hiervan. 
 
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/tinderSchermen.png)
+
+Bij Tinder was het registreer proces vrij lang. Ze vroegen al meteen naar meerdere eigenschappen, die bij sommige dating apps pas worden gevraagd als je jouw profiel aan maakt.
+
 
 
 ## Research andere dating apps
