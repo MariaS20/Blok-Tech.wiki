@@ -11,14 +11,18 @@ Bij Pug gebruiken ze geen extra haakjes of brackets om aan te geven dat Pug word
 Zelf vind ik dit niet heel handig omdat er geen onderscheid wordt gemaakt en ik zo de code niet heel makkelijk terug kan vinden. 
 
 ### EJS
-
+Bij EJS maken ze gebruik van de tekens <% en %> om aan te geven dat je aan het werken bent met EJS. De tekens van de bestaande html blijven geschreven zoals ze normaal staan. 
 
 ![](https://github.com/MariaS20/Blok-Tech/blob/master/images/EJS.png)
 
+Ik vind dit zelf er makkelijker uit zien omdat ik de html en EJS nog goed uit elkaar kan houden. 
 
 ### Handlebars
+Handlebars maakt gebruik van de volgende tekens:
 
 ![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Handlebars.png)
+
+Ik moet heel eerlijk zeggen dat ik de documentatie van Handlebars en de gebruiksaanwijzing erg lastig vond om te begrijpen. 
 
 ## Mijn keuze
 
