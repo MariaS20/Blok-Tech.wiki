@@ -4,8 +4,8 @@ Ik heb de volgende dating apps onderzocht: Tinder, Bumble en Tastebuds.
 
 ## Tinder
 
-Inventory of user intentions
-* 
+Ik heb zelf uitgeprobeerd hoe je inlogt bij Tinder en registreert. Hieronder de foto's hiervan. 
+
 
 
 ## Research andere dating apps
