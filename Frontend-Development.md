@@ -21,7 +21,6 @@ There are several statements for loops:
 A for loop repeats until a specified condition evaluates to false.
 
 `for ([initialExpression]; [condition]; [incrementExpression])
-
 statement
 `
 
