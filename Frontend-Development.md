@@ -32,3 +32,12 @@ When a for loop executes, the following occurs:
 4. If present, the update expression incrementExpression is executed.
 5. Control returns to Step 2.
 
+### do...while statement
+The do...while statement repeats until a specified condition evaluates to false.
+
+`do
+statement
+while(condition)
+`
+
+
