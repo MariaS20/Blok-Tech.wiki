@@ -11,9 +11,6 @@ There are several statements for loops:
 * for statement
 * do...while statement
 * while statement
-* labeled statement
-* break statement
-* continue statement
 * for...in statement
 * for...of statement
 
@@ -39,5 +36,14 @@ The do...while statement repeats until a specified condition evaluates to false.
 statement
 while(condition)
 `
+
+# Prototypes in Javascript
+
+# Hoisting
+
+# Higher Order Function
+
+# Closures
+
 
 
