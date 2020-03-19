@@ -27,12 +27,11 @@ Het laten zien van je favoriete albums in een swipe balk.
 
 ![albums](https://github.com/MariaS20/Blok-Tech/blob/master/images/albums.png)
 
-Visuals voor tinder reclame.
+Visuals voor Tinder reclame.
 
 ![Tinder](https://i1.wp.com/metro.co.uk/wp-content/uploads/2020/01/PRI_126940173.jpg?quality=90&strip=all&zoom=1&resize=644%2C288&ssl=1)
 
 
-Visuals voor bumble reclame.
+Visuals voor Bumble reclame.
 
-![Bumble](https://techcrunch.com/wp-content/uploads/2018/12/bumble2.jpg?w=730&crop=1)
 ![Bumble](https://media.nu.nl/m/1ynx2unadimb_wd640.jpeg)
