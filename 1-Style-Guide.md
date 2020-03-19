@@ -17,6 +17,8 @@ Voor het font heb ik gekozen voor de combinatie van Oswald en Open Sans.
 
 ![Font](https://github.com/MariaS20/Blok-Tech/blob/master/images/oswaldFont.png)
 
+Oswald wil ik vooral gebruiken voor de kopjes en het logo en Open Sans voor de gewone teksten. 
+
 
 ## Visuals
 Voor de visuals van de app en qua foto's wil ik graag alleen foto's gebruiken voor de personen zelf en de foto's van album covers. Maar ik zou ook graag gebruik willen maken van illustraties. Hieronder voorbeeld foto's van andere apps. 
