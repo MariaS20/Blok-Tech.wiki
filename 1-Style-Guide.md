@@ -8,7 +8,9 @@ Voor de kleuren heb ik vooral primaire/vrolijke kleuren gebruikt. Ik wil veel do
 ## Logo's
 Voor het logo wil ik vooral iets doen met een muzieknoot. Of in het thema van muziek. Hieronder heb ik een paar voorbeelden gemaakt. Ik heb gekozen voor de kleuren die ik hierboven heb aangegeven. Voor de naam heb ik gekozen voor soundmatch.
 
-![logo](https://github.com/MariaS20/Blok-Tech/blob/master/images/soundmatchLogo.png)
+![logo](https://github.com/MariaS20/Blok-Tech/blob/master/images/SoundmatchLogos.png)
+
+Ik vind de laatste vooral het beste bij de stijl passen, dat ik met kleuren als achtergrond ga spelen en een strak logo heb met kleine gekleurde muzieknootjes. 
 
 ## Fonts
 Voor het font heb ik gekozen voor de combinatie van Oswald en Open Sans. 
