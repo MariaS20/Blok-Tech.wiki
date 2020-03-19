@@ -29,5 +29,21 @@ Een paar min puntjes is dat er wordt gezegd dat het $80 is terwijl je jouw proef
 Ik heb uiteindelijk voor Visual Studio Code gekozen. Ik vond deze er het beste uit zien en veel packages zaten er al automatisch bij het installeren in. Ook vind ik de verbinding met Github hiervan erg fijn. Het werkt erg gemakkelijk en het is ook erg makkelijk te zien wanneer je een nieuwe commit kan maken of kan pushen/pullen van of naar Github. 
 
 # Packages
+Bij Visual Studio Code zitten al veel packages automatisch geïnstalleerd, nu heb ik er zelf nog 2 geïnstalleerd. 
+
+* CS Lint
+* Auto Rename Tag
+* Live Server
+
+### CS Lint
+CS Lint helpt om fouten te ontdekken in mijn javascript code, dit is erg handig om altijd extra te hebben zodat je zeker weet dat je geen fouten maakt. 
+
+### Auto Rename Tag
+De auto rename tag verandert automatisch beide tags als je er een edit. Zodat ze altijd gelijk blijven en je niet beide een voor een hoeft te veranderen. 
+
+### Live Server
+Hierdoor hoef ik niet telkens opnieuw server op te starten of browser te refreshen. Dit was ook al een optie in Brackets en dit vond ik toen erg handig. 
+
 
 ## Themes
+Ik heb gekeken naar andere themes, alleen deze waren allemaal niet veel beter. Dus ik ben gewoon met de originele Theme verder gegaan en ben er nu al aardig aan gewend, ik vind hem eigenlijk best mooi. 
