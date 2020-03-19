@@ -19,7 +19,7 @@ Voor het font heb ik gekozen voor de combinatie van Oswald en Open Sans.
 
 
 ## Visuals
-Voor de visuals van de app worden vooral foto's gebruikt van mensen die of met elkaar op de foto staan, of in hun eentje. Hier wil ik ook gebruik van maken. Hieronder voorbeelden van andere apps. 
+Voor de visuals van de app en qua foto's wil ik graag alleen foto's gebruiken voor de personen zelf en de foto's van album covers. Maar ik zou ook graag gebruik willen maken van illustraties. Hieronder voorbeeld foto's van andere apps. 
 
 Visuals voor tinder reclame.
 
