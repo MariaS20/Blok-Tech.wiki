@@ -10,6 +10,12 @@ Ik heb zelf uitgeprobeerd hoe je inlogt bij Tinder en registreert. Hieronder de 
 
 Bij Tinder was het registreer proces vrij lang. Ze vroegen al meteen naar meerdere eigenschappen, die bij sommige dating apps pas worden gevraagd als je jouw profiel aan maakt.
 
+* Tinder maakt gebruik van swipen (links is reject, rechts is match)
+* Je gaat vooral op foto's af van mensen. 
+* Mensen kunnen ervoor kiezen om bepaalde informatie niet te laten zien (denk aan bv. leeftijd)
+* 
+
+## Bumble
 
 
 ## Research andere dating apps
