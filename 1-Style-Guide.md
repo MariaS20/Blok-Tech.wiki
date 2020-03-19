@@ -23,6 +23,10 @@ Oswald wil ik vooral gebruiken voor de kopjes en het logo en Open Sans voor de g
 ## Visuals
 Voor de visuals van de app en qua foto's wil ik graag alleen foto's gebruiken voor de personen zelf en de foto's van album covers. Maar ik zou ook graag gebruik willen maken van illustraties. Hieronder voorbeeld foto's van andere apps. 
 
+Het laten zien van je favoriete albums in een swipe balk.
+
+![albums](https://github.com/MariaS20/Blok-Tech/blob/master/images/albums.png)
+
 Visuals voor tinder reclame.
 
 ![Tinder](https://i1.wp.com/metro.co.uk/wp-content/uploads/2020/01/PRI_126940173.jpg?quality=90&strip=all&zoom=1&resize=644%2C288&ssl=1)
