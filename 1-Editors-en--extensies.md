@@ -28,7 +28,7 @@ Een paar min puntjes is dat er wordt gezegd dat het $80 is terwijl je jouw proef
 ## Mijn Keuze 
 Ik heb uiteindelijk voor Visual Studio Code gekozen. Ik vond deze er het beste uit zien en veel packages zaten er al automatisch bij het installeren in. Ook vind ik de verbinding met Github hiervan erg fijn. Het werkt erg gemakkelijk en het is ook erg makkelijk te zien wanneer je een nieuwe commit kan maken of kan pushen/pullen van of naar Github. 
 
-# Packages
+# Extencies
 Bij Visual Studio Code zitten al veel packages automatisch geïnstalleerd, nu heb ik er zelf nog 2 geïnstalleerd. 
 
 * CS Lint
