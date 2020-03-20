@@ -1,4 +1,6 @@
 # Verschil airbnb en google
+Ik ben opzoek gegaan naar verschillen in JS code. Ik heb naar de code standaarden gekeken van Airbnb en Google. Hieronder de bevindingen. 
+
 
 ### Airbnb
 *  Maakt gebruik van const, let en niet van var.
