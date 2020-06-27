@@ -1,6 +1,5 @@
 # Progressive Enhancement
-
-
+Bij Progressive Enhancement gaat het er vooral om dat er een goede ondergrond staat voor een website, en dat hier steeds verbeteringen aan worden toegevoegd. Je begint met html, voegt dingen toe met CSS en uiteindelijk Javascript. Dit moet zo gebeuren dat de bezoeker de website nog steeds kan gebruiken ook al staat de Javascript of CSS bij de persoon zijn/haar browser uit.  
 
 ### Html
 ### CSS
