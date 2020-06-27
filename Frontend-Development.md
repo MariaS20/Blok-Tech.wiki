@@ -1,3 +1,10 @@
+# Progressive Enhancement
+
+
+
+### Html
+### CSS
+### Javascript
 
 # Scope
 Er zijn twee soorten scopes:
@@ -41,24 +48,67 @@ function logEten() {
 logEten();
 ```
 
-Conlusie, waneer een variabele in de functie wordt aangegeven kan deze niet hierbuiten gebruikt worden, dit heet de local scope. Wanneer een variabele buiten de functie wordt aangegeven kan deze wel in andere functies gebruikt worden, dit heet de global scope. 
+Conlusie, waneer een variabele in de functie wordt aangegeven kan deze niet hierbuiten gebruikt worden, dit heet de Local scope. Wanneer een variabele buiten de functie wordt aangegeven kan deze wel hierbuiten gebruikt worden, dit heet de Global scope. 
+
+Bron: 
+Ahmed, H. Understanding Scope in JavaScript. (2017). Geraadpleegd op 27 juni 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-local-scope
 
 
 # Context
 
 
+
 # Closures
+Een closure is een combinatie van een functie die gebundeld is met zijn omgeving. Een closure geeft je toegang tot een outer function's scope vanuit een inner function.
 
-A closure is the combination of a function bundled together (enclosed) with references to its surrounding state (the lexical environment). In other words, ** a closure gives you access to an outer function’s scope from an inner function. **  In JavaScript, closures are created every time a function is created, at function creation time.
+Om een closure te gebruiken moet je een functie declareren in een andere functie en deze vervolgens bloot stellen. Dit kan door de functie te returnen of door de functie door te geven aan een andere functie. 
 
-bron: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+```
+function makeAdder(x) {
+  return function(y) {
+    return x + y;
+  };
+}
+
+var add5 = makeAdder(5);
+var add10 = makeAdder(10);
+
+console.log(add5(2));  // 7
+console.log(add10(2)); // 12
+```
+
+In dit voorbeeld zijn add5 en add10 closures. Ze hebben dezelfde 'body definition', maar beiden slaan ze een andere lexical environment op.  
+
+
+bron: 
+MDN Contributers. Closures. (2020). Geraadpleegd op 29 mei 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+Ram, P. (2019). Geraadpleegd op 27 juni 2020. A simple guide to help you understand closures in JavaScript, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4#:%7E:text=A%20closure%20is%20a%20feature,to%20the%20outer%20function’s%20variables
+
 
 # Hoisting
 Functies en variabelen zijn hoisted in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
 
 Dit betekent dat men een functie of een variabele kan gebruiken voordat ze gedeclareerd is. Met andere woorden: een functie of een variabele kan gedeclareerd worden nadat ze al is gebruikt.
 
-bron: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+Hieronder een voorbeeld van het hoisten van variabelen:
+```
+hoist = 2
+var hoist;
+
+```
+
+Hieronder een voorbeeld van het hoisten van een functie:
+```
+hoistVoorbeeld(); 
+
+function hoistVoorbeeld() {
+  console.log("Voorbeeld van hoisting");
+}
+```
+
+bron: 
+MDN Contributers. Hoisting.(2019) Geraadpleegd op 25 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 
 
