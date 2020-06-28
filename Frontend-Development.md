@@ -10,7 +10,7 @@ De CSS zorgt voor het uiterlijk van de website. Hiermee zet je jouw visuele repr
 ### Javascript
 En als laatste kan je Javascript toevoegen. Dit zorgt alleen voor 'enhanced usability'. Hieronder zal ik een voorbeeld geven met mijn eigen website.
 
-Alleen HTML
+
 ![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Schermafbeelding%202020-06-28%20om%2008.39.23.png)
 
 Hier zie je dat ik de CSS en Javascript niet heb toegepast. Het ziet er erg kaal uit maar het formulier functioneert wel. 
@@ -27,6 +27,10 @@ Bij de foto hierboven zie je een klein verschil. Ik heb alle vragen niet meer on
 
 Bron:
 Dwyer, S. Progressive Enhancement: What It Is, And How To Use It? (2009). Geraadpleegd op 26 juni 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+
+***
+
 
 # Scope
 Er zijn twee soorten scopes:
@@ -76,8 +80,29 @@ Bron:
 Ahmed, H. Understanding Scope in JavaScript. (2017). Geraadpleegd op 27 juni 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript#toc-local-scope
 
 
-# Context
+***
 
+
+# Context
+Context is de waarde van het `this` keyword die verwijst naar het object die momenteel bezit over de uitgaande code of functie. De werking van context ligt ook vaak aan hoe de functie wordt aangeroepen. 
+
+`this` "de this keyword verwijst naar object waar het toe behoord.
+
+```
+var obj = {
+    foo: function() {
+        return this;   
+    }
+};
+
+obj.foo() === obj; // true
+```
+
+Bron:
+Gupta, D. (2019, 6 januari). Understanding Javascript ‘this’ keyword (Context). Geraadpleegd op 26 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+
+
+***
 
 
 # Closures
@@ -108,6 +133,9 @@ MDN Contributers. Closures. (2020). Geraadpleegd op 29 mei 2020, van https://dev
 Ram, P. (2019). Geraadpleegd op 27 juni 2020. A simple guide to help you understand closures in JavaScript, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4#:%7E:text=A%20closure%20is%20a%20feature,to%20the%20outer%20function’s%20variables
 
 
+***
+
+
 # Hoisting
 Functies en variabelen zijn hoisted in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
 
@@ -133,6 +161,8 @@ bron:
 MDN Contributers. Hoisting.(2019) Geraadpleegd op 25 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 
+***
+
 
 # Prototypes in Javascript
 Wanneer er een functie wordt gecreëerd in Javascript, voegt de Javascript engine een prototype property hieraan toe. Deze property is een object en wordt het prototype object genoemd. 
@@ -150,7 +180,10 @@ Wijst aan het object welke was bebruikt als prototype wanneer het object was gei
 
 Laat het toe om een functie te definiëren dat zal worden uitgevoerd wanneer een ongedefinieerd lid van een object word geroepen als een methode. 
 
-bron: https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
+bron: Mishra, R. (2017, 4 mei). Prototypes in Javascript. Geraadpleegd op 26 juni 2020, van https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
+
+***
+
 
 # Higher Order Function
 Functions that operate on other functions, either by taking them as arguments or by returning them, are called higher-order functions. Since we have already seen that functions are regular values, there is nothing particularly remarkable about the fact that such functions exist. The term comes from mathematics, where the distinction between functions and other values is taken more seriously.
@@ -167,7 +200,7 @@ console.log(greaterThan10(11));
 
 ```
 
-bron: https://eloquentjavascript.net/05_higher_order.html
+bron: Haverbeke, M. (2019). Eloquent Javascript. San Fransisco: William Pollock.
 
 
 
