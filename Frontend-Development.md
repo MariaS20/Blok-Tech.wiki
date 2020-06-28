@@ -1,5 +1,5 @@
 # Progressive Enhancement
-Bij Progressive Enhancement gaat het er vooral om dat er een goede ondergrond staat voor een website, en dat hier steeds verbeteringen aan worden toegevoegd. Je begint met html, voegt dingen toe met CSS en uiteindelijk Javascript. Dit moet zo gebeuren dat de bezoeker de website nog steeds kan gebruiken ook al staat Javascript of CSS bij de persoon zijn/haar browser uit.  
+Bij Progressive Enhancement gaat het er vooral om dat er een goede ondergrond staat voor een website, en dat hier steeds verbeteringen aan worden toegevoegd. Je begint met html, voegt dingen toe met CSS en uiteindelijk Javascript. Dit moet zo gebeuren dat de bezoeker de website nog steeds kan gebruiken ook al staat Javascript of CSS bij de persoon zijn/haar browser uit. De focus ligt echt bij de content. 
 
 ### Html
 Html kan je zien als de eerste laag. Hier wordt vooral gefocust op de tekst. Mensen die bijvoorbeeld een voice over gebruiken kunnen hier makkelijk doorheen. 
@@ -10,7 +10,23 @@ De CSS zorgt voor het uiterlijk van de website. Hiermee zet je jouw visuele repr
 ### Javascript
 En als laatste kan je Javascript toevoegen. Dit zorgt alleen voor 'enhanced usability'. Hieronder zal ik een voorbeeld geven met mijn eigen website.
 
+Alleen HTML
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Schermafbeelding%202020-06-28%20om%2008.39.23.png)
 
+Hier zie je dat ik de CSS en Javascript niet heb toegepast. Het ziet er erg kaal uit maar het formulier functioneert wel. 
+
+HTML en CSS
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Schermafbeelding%202020-06-28%20om%2008.38.01.png)
+
+Met de CSS kan ik echt mijn stijl hier aan toepassen, de knoppen wat mooier maken en vooral dingen in het midden zetten etc.
+
+HTML, CSS en Javascript
+![](https://github.com/MariaS20/Blok-Tech/blob/master/images/Schermafbeelding%202020-06-28%20om%2008.37.26.png)
+
+Bij de foto hierboven zie je een klein verschil. Ik heb alle vragen niet meer onder elkaar staan maar in tabs. Zo kan de gebruiker goed zien welke vraag hij/zij moet invullen, ook heb ik kleine dingen aangepast zoals het rood worden van een input blokje zodat de gebruiker deze niet vergeet. Hier maak ik dus gebruik van Progressive Enhancement. 
+
+Bron:
+Dwyer, S. Progressive Enhancement: What It Is, And How To Use It? (2009). Geraadpleegd op 26 juni 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 # Scope
 Er zijn twee soorten scopes:
