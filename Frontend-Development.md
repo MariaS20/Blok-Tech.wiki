@@ -124,13 +124,17 @@ console.log(add5(2));  // 7
 console.log(add10(2)); // 12
 ```
 
-In dit voorbeeld zijn add5 en add10 closures. Ze hebben dezelfde 'body definition', maar beiden slaan ze een andere lexical environment op.  
+In dit voorbeeld zijn add5 en add10 closures. Ze hebben dezelfde 'body definition', maar beiden slaan ze een andere lexical environment op. 
+
+'Lexical environment' is created every time you create a scope using the curly brackets {}. It can be nested: {{…}} 
 
 
 bron: 
 MDN Contributers. Closures. (2020). Geraadpleegd op 29 mei 2020, van https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 Ram, P. (2019). Geraadpleegd op 27 juni 2020. A simple guide to help you understand closures in JavaScript, van https://medium.com/@prashantramnyc/javascript-closures-simplified-d0d23fa06ba4#:%7E:text=A%20closure%20is%20a%20feature,to%20the%20outer%20function’s%20variables
+
+Javascript Teacher. (2018). Geraadpleegd op 27 juni 2020. JavaScript Tutorial — Lexical Environment, van https://medium.com/@js_tut/javascript-tutorial-lexical-environment-3ee161bb2295
 
 
 ***
@@ -156,6 +160,8 @@ function hoistVoorbeeld() {
   console.log("Voorbeeld van hoisting");
 }
 ```
+
+Bij beide voorbeelden is te zien dat eerst een variabele gebruikt wordt voordat ze zijn gedeclareerd. 
 
 bron: 
 MDN Contributers. Hoisting.(2019) Geraadpleegd op 25 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
